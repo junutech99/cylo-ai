@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b14" />
+  <title>CYLO AI — Think Beyond Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span>C</span><i></i></div>
+        <div><div class="brand-name">CYLO<span> AI</span></div><div class="brand-tag">THINK BEYOND LIMITS</div></div>
+      </div>
+      <button class="new-chat" id="newChat"><span>＋</span> New conversation</button>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active"><span>✧</span> AI Assistant</button>
+      <button class="nav-item" id="focusPrompt"><span>⌘</span> Prompt library</button>
+      <div class="side-label history-label">RECENT CHATS</div>
+      <div id="history" class="history-list"><div class="empty-history">Your conversations<br>will appear here.</div></div>
+      <div class="sidebar-bottom">
+        <div class="status-line"><span class="status-dot"></span><span>CYLO is ready</span></div>
+        <div class="version">CYLO AI <span>•</span> Preview 1.0</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="top-context"><span class="tiny-orb"></span> CYLO Intelligence <span class="top-divider">/</span> <span class="muted">Personal workspace</span></div>
+        <div class="top-actions">
+          <button class="icon-btn" id="themeToggle" title="Toggle theme">☼</button>
+          <div class="avatar">C</div>
+        </div>
+      </header>
+
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR AI, REIMAGINED <span class="eyebrow-line"></span></div>
+          <div class="hero-orb"><div class="orb-core">C</div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><span class="orbit-star star-a">✦</span><span class="orbit-star star-b">✧</span></div>
+          <h1>Ideas become<br><em>extraordinary.</em></h1>
+          <p class="hero-copy">Meet your intelligent creative partner.<br>Ask anything. Explore everything. Go beyond.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain a difficult topic in simple Bengali."><span class="suggestion-icon blue">✧</span><span><b>Learn something</b><small>Make complex ideas simple</small></span><span class="arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Help me build a beautiful modern website."><span class="suggestion-icon gold">⌘</span><span><b>Build a project</b><small>Turn ideas into reality</small></span><span class="arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Write a professional email for me."><span class="suggestion-icon violet">✎</span><span><b>Write something</b><small>Words that make an impact</small></span><span class="arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Give me a creative idea for a new project."><span class="suggestion-icon mint">✳</span><span><b>Explore ideas</b><small>Discover a new direction</small></span><span class="arrow">↗</span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <div class="composer">
+          <textarea id="promptInput" rows="1" placeholder="Message CYLO AI..." aria-label="Message CYLO AI"></textarea>
+          <div class="composer-tools">
+            <div class="tool-left"><span class="model-indicator"><span></span> CYLO Assistant</span><span class="tool-hint">Enter to send · Shift + Enter for new line</span></div>
+            <button class="send-btn" id="sendBtn" aria-label="Send message"><span>↑</span></button>
+          </div>
+        </div>
+        <div class="disclaimer">CYLO AI can make mistakes. Check important information. <span>Crafted for curious minds.</span></div>
+      </footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
